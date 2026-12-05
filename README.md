@@ -23,12 +23,12 @@ Each program does some busy work three times, prints after each round through a 
 
 ## Build and run
 
-You need `clang`, LLVM's linker `ld.lld` and `qemu-system-aarch64` on your `PATH` (Homebrew has them as `llvm`, `lld` and `qemu`).
-
 ```
 make run      # build kernel.elf and start it in QEMU
 make clean    # remove the build output
 ```
+
+You need `clang`, LLVM's linker `ld.lld` and `qemu-system-aarch64`. **[How to run it](RUNNING.md)** has the setup for macOS, Ubuntu and Windows, the output you should see, and a few things to try.
 
 ## What it leaves out
 
